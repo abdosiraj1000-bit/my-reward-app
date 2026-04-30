@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق المهام والمكافآت</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>نظام الإنجاز 🏆</h1>
+            <div class="score-board">نقاطك الحالية: <span id="points">0</span> ⭐</div>
+        </header>
+
+        <section class="task-section">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="ما هو هدفك القادم؟">
+                <button onclick="addTask()">إضافة مهمة (+10 نقاط)</button>
+            </div>
+            <ul id="taskList"></ul>
+        </section>
+
+        <hr>
+
+        <section class="reward-section">
+            <h3>متجر المكافآت 🎁</h3>
+            <div class="rewards-list">
+                <button onclick="buyReward(50)">فترة راحة (50 نقطة)</button>
+                <button onclick="buyReward(100)">لعب ساعة (100 نقطة)</button>
+                <button onclick="buyReward(200)">وجبة مفضلة (200 نقطة)</button>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
